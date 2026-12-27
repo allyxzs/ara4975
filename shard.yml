@@ -1,0 +1,10 @@
+name: ara4975
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Everyday Objects Planner — Local everyday objects planner with goals, tasks, deadlines and on-device reminders (ARA 4975, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4975:
+    main: src/main.cr
